@@ -44,6 +44,7 @@ Every direction (not only C) names the patterns it uses from the pattern library
 
 ## Rules
 
+- **Icons come from the icon library in PROJECT.md** (or one a direction proposes when it's "choose for me"), as the real SVGs inlined with `currentColor`; see `references/icon-sources.md`. Never draw icons or use emoji. Name the library and weight in each direction's notes.
 - Respect every anti-pattern in PROJECT.md.
 - Every direction must satisfy the "essential conventions" from Phase 2.
 - All text must meet WCAG AA contrast.

@@ -20,7 +20,7 @@ An approval-gated process that takes a website project from intake and competito
 | 7 | Developer handoff | references/phase-7-handoff.md | handoff/ (README, tokens, specs, components, assets, content, build checklist) |
 | 8 | Development (code from Figma) | references/phase-8-development.md | website/ code (prototype or production), dev notes, launch checklist |
 
-Shared guidance: `references/visual-richness.md` (avoiding a "plain" page), `references/ai-look-check.md` (avoiding a generated, template look), `references/image-selection.md` (image sources, choosing and placing photos) `references/companion-skills.md` (other installed skills each phase uses, when they're available) and `references/figma-variables.md` (the variable collections, semantic and component color tokens, bindings and Style Guide documentation every Figma build uses).
+Shared guidance: `references/visual-richness.md` (avoiding a "plain" page), `references/ai-look-check.md` (avoiding a generated, template look), `references/image-selection.md` (image sources, choosing and placing photos), `references/icon-sources.md` (icon libraries such as Phosphor, Lucide, Tabler, Heroicons and Material Symbols: choosing, downloading, licences and use in each phase), `references/companion-skills.md` (other installed skills each phase uses, when they're available) and `references/figma-variables.md` (the variable collections, semantic and component color tokens, bindings and Style Guide documentation every Figma build uses).
 
 ## Step 1 — Work out which phase to run
 
@@ -98,6 +98,7 @@ Phase 0 collects these, with choices and defaults:
 - **Frames (always asked):** which to design, in any combination: desktop, tablet, mobile. Then the width of each.
 - **Grid (always asked, per chosen frame):** columns, gutter, side margin and section spacing, as numbers the user can type, prefilled with the recommended values.
 - **Images (always asked):** upload them in the chat, paste a Figma frame link holding all the images, send a website link to collect them from (Unsplash, Pexels, the client's site: downloaded with source and licence recorded, and tested at intake because the session's network may block the site), or none yet (placeholders + shot list, asked again before Phase 5).
+- **Icons (always asked):** an icon library (Phosphor, Lucide, Tabler, Heroicons, Material Symbols), the client's own icons, or "choose for me" (Phosphor Regular), plus the style or weight. Icons are downloaded as real SVGs from the library's npm package and recorded with their licence (`references/icon-sources.md`). Never draw icons or use emoji as icons.
 - **Existing material (always asked):** whether an existing design exists and how to use it, contact details, which proof can be shown (client logos, accreditations, testimonials) and where those files are.
 - **Client name** (for the Figma thumbnail; defaults to the brand name).
 - **Figma file link** for the design.

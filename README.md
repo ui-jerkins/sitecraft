@@ -19,9 +19,11 @@ Each phase reads what the previous one wrote, does its job, checks its own work,
 
 Phase 5 builds into your own Figma file, so the Figma connector needs to be connected with edit access to the file.
 
+Icons come from a real icon library chosen at intake — Phosphor (default), Lucide, Tabler, Heroicons or Material Symbols — or the client's own set. Sitecraft downloads the SVGs from the library's npm package, builds them as Figma components bound to icon tokens, and records each library's licence for handoff.
+
 ## What's inside
 
 - `sitecraft/SKILL.md` — the workflow and universal rules
-- `sitecraft/references/` — full instructions for each phase, plus shared checks (AI-look check, visual richness, image selection, Figma variables, companion skills)
+- `sitecraft/references/` — full instructions for each phase, plus shared checks (AI-look check, visual richness, image selection, icon sources, Figma variables, companion skills)
 - `sitecraft/scripts/` — contrast checker, HTML render check, Figma Style Guide and thumbnail builders
 - `sitecraft/assets/project-template.md` — the PROJECT.md template

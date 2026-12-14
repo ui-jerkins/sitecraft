@@ -72,8 +72,13 @@
 - Image sources and licences: inputs/photos/photo-sources.md (website-link source)
 - Supplied: yes / not yet
 - Stock photos allowed: yes / no
-- Icon style or library:
 - Illustration: none / style:
+
+## Icons
+- Library: choose for me (default: Phosphor Regular) / Phosphor / Lucide / Tabler / Heroicons / Material Symbols / client's own [upload or Figma link] / none
+- Style or weight: (e.g. Phosphor regular, Heroicons outline, Material rounded)
+- Package and licence: (e.g. @phosphor-icons/core, MIT) — download test: works / blocked
+- Icon list and sources: inputs/brand/icons/icon-sources.md
 
 ## Existing design
 - Exists: no / yes — [Figma frame link or URL]

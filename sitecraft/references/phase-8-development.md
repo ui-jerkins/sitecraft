@@ -61,6 +61,8 @@ Semantic HTML5 landmarks and heading order; meaningful alt text; AA contrast; ke
 
 ## Images
 
+- **Icons:** use the chosen library's component package (e.g. `@phosphor-icons/react`, `lucide-react`) or the exported SVGs from `handoff/assets/icons/`, sized and colored with the tokens. Never redraw them. Keep the library's licence notice in the project (see `references/icon-sources.md`).
+
 Use the exported assets from `handoff/assets/` (responsive sizes, modern formats, alt text). Image links may be used directly only for a prototype. For production, download them into the project (licence permitting).
 
 ## Visual richness

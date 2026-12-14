@@ -18,7 +18,7 @@ There are two parts: **A. Intake questions** (new project) and **B. Readiness ch
 - Offer two modes on the first screen:
   - **Quick intake** (recommended for most projects): screens 1–6 below. Everything else gets a default, labeled "(default)" in PROJECT.md.
   - **Full intake:** screens 1–6 plus the extra detail screens.
-- **Never skip screens 3 (fonts), 4 (frames + images), 6 (grid) or 7 (existing material and real assets), even in quick mode.** These are the user's design decisions and real business facts, not defaults to fill in silently.
+- **Never skip screens 3 (fonts), 4 (frames, images + icons), 6 (grid) or 7 (existing material and real assets), even in quick mode.** These are the user's design decisions and real business facts, not defaults to fill in silently.
 - Use the question tool's input kinds: **text** questions for names and links, **number** questions (with `defaultValue` set to the recommended value) for grid values, and **multiSelect** for frames. A skipped text question means "choose / suggest for me"; a number left at its default means the recommended value.
 
 ### Before screen 1 — Reuse an earlier project?
@@ -65,7 +65,7 @@ A skipped role is recorded as "choose for me": Phase 3 proposes a pairing for it
 - Check that each is available for the web (Google Fonts, Adobe Fonts, Fontshare, or a licence the client owns). Record the source in PROJECT.md.
 - **Warn now about Figma:** the Figma connection used in Phase 5 can usually load only Google Fonts, even when the user has the font installed on their own computer. For a non-Google font, Phase 5 builds with a close Google stand-in applied through shared text styles. The user then swaps the family in those styles in one step. Record "Figma: stand-in needed" in PROJECT.md.
 
-### Screen 4 — Frames, images and goal (always asked)
+### Screen 4 — Frames, images, icons and goal (always asked)
 
 1. **"Which frames should I design?"** (**multiSelect**: Desktop / Tablet / Mobile). Any combination is valid, including one frame only. Recommended: Desktop + Mobile. Only the chosen frames are designed in Phases 3–6. The coded site (Phase 8) is still responsive at every width.
 2. **"Which images should I use?"** This is always asked, never defaulted:
@@ -74,7 +74,12 @@ A skipped role is recorded as "choose for me": Phase 3 proposes a pairing for it
    - **I'll send a website link:** a page to collect the images from, such as an Unsplash or Pexels collection or photo pages, or the client's current site. Ask for the link(s) on screen 5. The workflow downloads the images into `inputs/photos/`, records each image's source and licence, and places them in Figma itself (see `image-selection.md`). The link is tested in the readiness check, because this session's network may not allow the site.
    - **None yet:** use labeled placeholders; Phase 4 writes a photo shot list. Ask again before Phase 5.
    - A shared folder (Drive, Dropbox), only if the user types it: handled as in `image-selection.md`.
-3. **Primary goal:** the one action the site must drive (e.g. book a consultation, call, buy, sign up). Free text with an example.
+3. **"Which icon library should I use?"** Always asked, so icons are real and consistent instead of drawn or emoji (details in `icon-sources.md`):
+   - **Choose for me** (recommended): Phosphor Regular, or another library if the approved direction calls for it.
+   - **Phosphor** · **Lucide** · **Tabler** · **Heroicons** · **Material Symbols** (offer the two or three most likely as options; the user can type any other open library).
+   - **The client's own icons:** uploaded SVGs or a Figma frame link (asked on screen 5).
+   - **No icons.**
+4. **Primary goal:** the one action the site must drive (e.g. book a consultation, call, buy, sign up). Free text with an example.
 
 ### Screen 5 — Frame widths and image link
 
@@ -82,6 +87,7 @@ One question per frame chosen on screen 4 (skip the others):
 - **Desktop width:** 1440 (recommended) / 1920 / 1280, or a custom number typed in.
 - **Tablet width:** 768 (recommended) / 834 / 1024, or a custom number.
 - **Mobile width:** 390 (recommended) / 375 / 360, or a custom number.
+- **Icon style** (only if a library was named on screen 4): Phosphor weight (thin / light / regular (recommended) / bold / fill / duotone); Heroicons or Tabler outline (recommended) / solid or filled; Material Symbols outlined / rounded (recommended) / sharp; Lucide stroke 2 (recommended) / 1.5. Skip for "choose for me". For the client's own icons, ask for the upload or the Figma frame link here.
 - **Figma image frame link** (text question), if the user chose that source. If they chose upload, ask them to attach the files now, or say they'll do it before Phase 5.
 - **Website link(s)** (text question), if the user chose that source: one or more page links, one per line (placeholder: "e.g. an Unsplash collection, Pexels photo pages, or the client's site"). Then ask, with choices: **pick the best ones for the shot list** (recommended) / **use every image on the page** / **only the ones I name** (text). If the link is the client's own site, add: **"Does the client own these images or have the rights to use them?"** (yes / not sure). "Not sure" means they're used as stand-ins only, and that's recorded.
 
@@ -138,7 +144,7 @@ On frames wider than 1440, warn that body text must stay within its max line len
 - **Scope:** pages in scope (homepage only / list); sections that must appear; number of style directions (3 recommended / 2 / 1).
 - **Contact and conversion:** contact methods (phone, form, booking tool, WhatsApp, Messenger, email); what happens after a form submission.
 - **Audience and language:** primary audience in one sentence; language(s), and whether the site is multilingual.
-- **Content inventory:** client copy (final / draft / none → Phase 2b); verified testimonials, stats, certifications, awards, client logos; stock photos allowed?; icon style or library.
+- **Content inventory:** client copy (final / draft / none → Phase 2b); verified testimonials, stats, certifications, awards, client logos; stock photos allowed? (The icon library is asked on screen 4.)
 - **Build and delivery:** who builds the site (us in Phase 8 / the client's developer / a no-code tool: Webflow, Framer, WordPress); tech stack; deadline; review rounds.
 - **Requirements:** accessibility level (WCAG 2.1 AA recommended); dark mode (no / yes); legal (privacy notice, cookie consent, regulated claims in health or finance); SEO focus (main keywords, location).
 
@@ -184,6 +190,7 @@ Read first: PROJECT.md and everything in inputs/.
 7. **Brand check:** confirm the logo files (format, and which of colour / dark / white exist; flag a white-only logo), the colors (with contrast results) and the fonts (web and Figma availability). Never guess font names from images.
 7a. **Existing design and real assets:** open the existing design (if any) and list what it holds: contact details, client logos, accreditations, photos, wording. Note anything in it that contradicts PROJECT.md or the copy. Restate how it will be used (content only / inspiration / layout to follow).
 8. **Images:** confirm the source works. Open the Figma frame, or list the uploaded files. For a **website link**, run the test in `image-selection.md` → "Website link" now: read the page, download one image, and report the result. If the site is blocked, say so in this report, name the exact hosts to allow, and offer the other sources. Don't let Phase 3 or Phase 5 discover it. Identify each photo by screenshotting its own node, never by its position on a canvas screenshot. In the Zookeeper trial, guessing from positions swapped two node IDs. If the user picked a source but hasn't supplied it yet (no link, no files), list it under **Missing** and ask for it again here.
+8b. **Icons:** if a library was chosen, run the download test in `icon-sources.md` → "Getting the files": `npm pack` the package and extract one icon. Report whether it worked; if npm is blocked, ask the user now how they'll supply the icons (upload or Figma frame). For the client's own icons, list the files and flag any that aren't SVG.
 9. **Copy:** list what the client copy covers and what's missing. If there's none, Phase 2b will draft it.
 10. Compare PROJECT.md with the inputs and list contradictions.
 11. Produce a readiness report in the conversation: **Ready** · **Missing (blocking)** · **Missing (non-blocking)** · **Questions for the client.**
